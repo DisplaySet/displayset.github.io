@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DisplayPilot</title>
         <item>
+            <title>1.1.0</title>
+            <pubDate>Wed, 02 Dec 2026 15:03:00 +0800</pubDate>
+            <sparkle:version>20261202.1459</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DisplayPilot Pro 1.1.0 — 2026-12-02
+
+Quickly move running app windows to another display with per-app layout controls. The quick-move submenu now loads candidates on demand, appears near the pointer, and stays within the display's visible area. Cross-display placement is more reliable, with adaptive sizing, safer frame recovery, and clearer feedback when an app cannot fill the available area.
+
+使用每个 App 的布局选项，快速将运行中的窗口移到其他显示器。快速移动子菜单改为按需加载，在鼠标指针附近打开并保持在屏幕可用区域内。此次还改进跨屏定位、自适应缩放和失败回滚；当 App 无法铺满可用区域时会提供更明确的反馈。
+]]></description>
+            <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261202.1459/DisplayPilot.dmg" length="4336556" type="application/octet-stream" sparkle:edSignature="K1bJ6XbBzXbpdl5hGLCuB5PdboCwIJ3U+9LtSEEfd/g1zrTSWCGRmGz2WK8pRtlWGC4iLoaJD00k/06mRy3kAQ=="/>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Thu, 26 Nov 2026 18:33:00 +0800</pubDate>
             <sparkle:version>20261126.1831</sparkle:version>
@@ -36,6 +50,6 @@ This release adds Workspace Sets for saving and applying a display profile toget
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Hy4noCPJ4dQVts4gLTbpze6jsP2OwkW37rWtqbHHVmI6Mtvf93JnoddwCZDq36BPCaOeGPQ4XdOW9CGwUPqwCQ==
-length: 3231
+edSignature: rIILNTmskpMyByJJcg2NfAsUYaLlJhxJr6mhS+2HW0TBzSewiqGJBTw18Bt28Xu+wPFumw3Y2FSvFQ7bThJpAw==
+length: 4675
 -->
