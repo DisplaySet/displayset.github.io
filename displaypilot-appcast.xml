@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DisplayPilot</title>
         <item>
+            <title>1.1.1</title>
+            <pubDate>Fri, 04 Dec 2026 09:21:25 +0800</pubDate>
+            <sparkle:version>20261204.0919</sparkle:version>
+            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DisplayPilot Pro 1.1.1 — 2026-12-04
+
+Improves window layout reliability when moving apps between displays with different resolutions. Workspace-set previews and status-menu layout rows are clearer and more consistent.
+
+修复跨分辨率显示器之间移动窗口时的布局应用问题，并改进工作集预览和状态栏菜单中的布局显示。
+]]></description>
+            <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261204.0919/DisplayPilot.dmg" length="4378274" type="application/octet-stream" sparkle:edSignature="lwoXS+fiGCong3+34B0acXWqjHaXWHRRjAWNEGwkfF3WS8yHtdvIrRCGFLgeOzF8oNloJw4S92lbv3SC5oSVDA=="/>
+        </item>
+        <item>
             <title>1.1.0</title>
             <pubDate>Wed, 02 Dec 2026 15:03:00 +0800</pubDate>
             <sparkle:version>20261202.1459</sparkle:version>
@@ -33,23 +47,9 @@ Quickly move a running app's window to the display under the status menu. Each a
 ]]></description>
             <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261126.1831/DisplayPilot.dmg" length="4240729" type="application/octet-stream" sparkle:edSignature="fnd3Qm3c7LVqWscMDh3eBxbLp0bSIv46skmVbb7Ag6nJwKHi5+wEYt+doZ9WyfONfUvBsoYDG/47chCIlzqDDw=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 17 Oct 2026 08:48:22 +0800</pubDate>
-            <sparkle:version>20261017.0845</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# DisplayPilot for macOS
-
-This release adds Workspace Sets for saving and applying a display profile together with window layouts. Frequently used workspace sets and layouts are easier to reach, and you can choose small, medium, or large context-menu rows with a live preview. New shortcuts in the display profile, window layout, and workspace set sections open the matching save or creation flow directly.
-
-此版本新增工作集，可将显示器方案与窗口布局组合保存并一键应用；常用工作集和窗口布局更易查找。右键菜单增加小、中、大尺寸及实时预览，也可从显示器方案、窗口布局和工作集分区快捷启动对应的另存或新建流程。
-]]></description>
-            <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261017.0845/DisplayPilot.dmg" length="3877713" type="application/octet-stream" sparkle:edSignature="DsEX8sj400cSTD7Xr6+VKT3Wq+0rqDl5PsfifOCKn4Yl0YyLZZ5widwNCpU8Su0FL35X8i8HywZMygwkAVtMCQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rIILNTmskpMyByJJcg2NfAsUYaLlJhxJr6mhS+2HW0TBzSewiqGJBTw18Bt28Xu+wPFumw3Y2FSvFQ7bThJpAw==
-length: 4675
+edSignature: pvA800HW41EbnRu3TlnINJVPwcYBcpjmHs3CDUcjL4QjSFpPWfeMq5Kg2ci3DYwszubRXt5Ywi14k/OSTbmmAg==
+length: 4332
 -->
