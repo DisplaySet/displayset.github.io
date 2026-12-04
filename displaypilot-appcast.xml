@@ -6,6 +6,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>DisplayPilot</title>
         <item>
+            <title>1.1.2</title>
+            <pubDate>Fri, 04 Dec 2026 11:41:48 +0800</pubDate>
+            <sparkle:version>20261204.1139</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# DisplayPilot Pro 1.1.2 — 2026-12-04
+
+Fixes window selection for apps that expose dialogs before standard windows, preventing layout changes from being applied to a dialog instead of the main window. WindowServer fallback matching now rejects unrelated windows. Window sizing now respects per-edge tolerances, avoiding false failure reports when a centered window is within a few points of the available bounds.
+
+修复部分应用将对话框排在标准窗口之前时，布局误应用到对话框的问题；加强 WindowServer 回退匹配，避免将其他窗口误认为目标窗口。窗口尺寸验证改为按边缘容差判断，避免居中窗口只差几像素时被误报为失败。
+]]></description>
+            <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261204.1139/DisplayPilot.dmg" length="4380258" type="application/octet-stream" sparkle:edSignature="q1+o8dqdjKt7hkihHRq7+S5UPlHM1y1g9xSDtdMtiZ3hXWadX6eCOoCfwj1ickG2GUZwXvesdqQQ+5/M+ewLDw=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Fri, 04 Dec 2026 09:21:25 +0800</pubDate>
             <sparkle:version>20261204.0919</sparkle:version>
@@ -33,23 +47,9 @@ Quickly move running app windows to another display with per-app layout controls
 ]]></description>
             <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261202.1459/DisplayPilot.dmg" length="4336556" type="application/octet-stream" sparkle:edSignature="K1bJ6XbBzXbpdl5hGLCuB5PdboCwIJ3U+9LtSEEfd/g1zrTSWCGRmGz2WK8pRtlWGC4iLoaJD00k/06mRy3kAQ=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Thu, 26 Nov 2026 18:33:00 +0800</pubDate>
-            <sparkle:version>20261126.1831</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# DisplayPilot Pro — 2026-11-26
-
-Quickly move a running app's window to the display under the status menu. Each app appears once, with single-window layout choices and the existing multi-window selection flow. This release also improves window layout selection, display-profile-based common layouts, workspace set filtering, and status menu sizing.
-
-从状态栏菜单快速将运行中 App 的窗口移到当前显示器。每个 App 只显示一行，并提供单窗布局选项；多窗口时沿用窗口布局的选择流程。此版本还改进窗口布局选择、按显示器方案筛选常用布局、工作集筛选和右键菜单尺寸。
-]]></description>
-            <enclosure url="https://github.com/DisplaySet/displayset.github.io/releases/download/displaypilot-20261126.1831/DisplayPilot.dmg" length="4240729" type="application/octet-stream" sparkle:edSignature="fnd3Qm3c7LVqWscMDh3eBxbLp0bSIv46skmVbb7Ag6nJwKHi5+wEYt+doZ9WyfONfUvBsoYDG/47chCIlzqDDw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: pvA800HW41EbnRu3TlnINJVPwcYBcpjmHs3CDUcjL4QjSFpPWfeMq5Kg2ci3DYwszubRXt5Ywi14k/OSTbmmAg==
-length: 4332
+edSignature: lBKKI3qZEx1sp1HypaWO1tu3VbOjhfRFpE7y3ANLNdL1kbGwDNFvOi4eA/4lzHgxoXwMZllt0NDz6hr3qZAIAw==
+length: 4386
 -->
