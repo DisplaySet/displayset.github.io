@@ -38,7 +38,7 @@
 }
 
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;overflow-x:hidden;transition:background-color .2s ease,color .2s ease}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;transition:background-color .2s ease,color .2s ease}
 .nav,main,footer{max-width:1080px;margin:auto}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:24px 28px;position:relative}
 .brand{font-weight:750;font-size:20px;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px;z-index:2}
@@ -108,6 +108,18 @@ h2{font-size:clamp(24px,4vw,30px);letter-spacing:-.03em}
 .screenshot-grid figcaption{display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:var(--card-bg);flex-grow:1}
 .screenshot-grid figcaption strong{font-size:18px}
 .screenshot-grid figcaption span{color:var(--muted);font-size:14px}
+.app-directory{border-top:1px solid var(--line);margin-top:72px;padding-top:48px}
+.app-directory h2{margin:0 0 24px}
+.app-directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.app-card{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card-bg)}
+.app-card-heading{display:flex;align-items:center;gap:12px;min-width:0}
+.app-icon{display:block;width:56px;height:56px;flex:0 0 56px;object-fit:contain;border-radius:12px;background:var(--soft)}
+.app-card h3{min-width:0;margin:0;font-size:18px;overflow-wrap:anywhere}
+.app-card h3 a{color:var(--ink);text-decoration:none}
+.app-card h3 a:hover{color:var(--accent)}
+.app-card p{margin:0;color:var(--muted);flex-grow:1}
+.app-link{align-self:flex-start;color:var(--accent);font-weight:650;text-decoration:none}
+.app-link:hover{text-decoration:underline}
 
 /* 图片点击放大弹窗 (Lightbox) */
 .lightbox{position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(10,14,20,.88);backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;z-index:9999;cursor:zoom-out;padding:24px;box-sizing:border-box}
@@ -123,6 +135,37 @@ footer{border-top:1px solid var(--line);padding:22px 28px;display:flex;justify-c
   main{padding:18px 20px 60px}
   footer{padding:18px 20px}
   .grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+}
+
+@media(min-width:721px) and (max-width:800px){
+  .nav-menu-btn{display:inline-flex}
+  .nav-menu-toggle:checked ~ .nav-actions .nav-menu-btn .icon-open{display:none}
+  .nav-menu-toggle:checked ~ .nav-actions .nav-menu-btn .icon-close{display:inline}
+  .nav-menu-toggle:checked ~ .nav-actions .nav-menu-btn{background:var(--soft)}
+  .nav nav{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:var(--nav-dropdown-bg);
+    flex-direction:column;
+    align-items:stretch;
+    padding:16px 20px 24px;
+    gap:0;
+    border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(0,0,0,.15);
+    z-index:10;
+  }
+  .nav-menu-toggle:checked ~ nav{display:flex}
+  .nav nav a{
+    padding:12px 0;
+    border-bottom:1px solid var(--line);
+    font-size:16px;
+    font-weight:550;
+    color:var(--ink);
+  }
+  .nav nav a:last-child{border-bottom:none;padding-bottom:4px}
 }
 
 @media(max-width:720px){
@@ -164,7 +207,12 @@ footer{border-top:1px solid var(--line);padding:22px 28px;display:flex;justify-c
   .hero{padding:30px 0 50px}
   .actions{flex-direction:column;align-items:stretch;gap:10px}
   .actions .button{width:100%}
+  .app-directory-grid{grid-template-columns:1fr}
   .grid,.price-grid{grid-template-columns:1fr}
   .screenshot-grid{grid-template-columns:1fr}
   footer{flex-direction:column;align-items:flex-start;gap:10px;padding:16px 20px}
+}
+
+@media(max-width:360px){
+  .actions .button{padding-left:12px;padding-right:12px;font-size:15px}
 }

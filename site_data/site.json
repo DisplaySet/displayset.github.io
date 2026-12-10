@@ -1,0 +1,164 @@
+{
+  "base_url": "https://displayset.github.io",
+  "favicon": "favicon.ico",
+  "directory_pages": [
+    "index.html",
+    "zh-hans.html",
+    "displaypilot.html",
+    "zh-hans-displaypilot.html"
+  ],
+  "pages": {
+    "index.html": {
+      "lang": "en",
+      "canonical": "/",
+      "alternates": {
+        "en": "/",
+        "zh-Hans": "/zh-hans.html",
+        "x-default": "/"
+      }
+    },
+    "zh-hans.html": {
+      "lang": "zh-Hans",
+      "canonical": "/zh-hans.html",
+      "alternates": {
+        "en": "/",
+        "zh-Hans": "/zh-hans.html",
+        "x-default": "/"
+      }
+    },
+    "displaypilot.html": {
+      "lang": "en",
+      "canonical": "/displaypilot.html",
+      "alternates": {
+        "en": "/displaypilot.html",
+        "zh-Hans": "/zh-hans-displaypilot.html",
+        "x-default": "/displaypilot.html"
+      }
+    },
+    "zh-hans-displaypilot.html": {
+      "lang": "zh-Hans",
+      "canonical": "/zh-hans-displaypilot.html",
+      "alternates": {
+        "en": "/displaypilot.html",
+        "zh-Hans": "/zh-hans-displaypilot.html",
+        "x-default": "/displaypilot.html"
+      }
+    },
+    "guide.html": {
+      "lang": "en",
+      "canonical": "/guide.html",
+      "alternates": {
+        "en": "/guide.html",
+        "zh-Hans": "/zh-hans-guide.html",
+        "x-default": "/guide.html"
+      }
+    },
+    "zh-hans-guide.html": {
+      "lang": "zh-Hans",
+      "canonical": "/zh-hans-guide.html",
+      "alternates": {
+        "en": "/guide.html",
+        "zh-Hans": "/zh-hans-guide.html",
+        "x-default": "/guide.html"
+      }
+    },
+    "support.html": {
+      "lang": "en",
+      "canonical": "/support.html",
+      "alternates": {
+        "en": "/support.html",
+        "zh-Hans": "/zh-hans-support.html",
+        "x-default": "/support.html"
+      }
+    },
+    "zh-hans-support.html": {
+      "lang": "zh-Hans",
+      "canonical": "/zh-hans-support.html",
+      "alternates": {
+        "en": "/support.html",
+        "zh-Hans": "/zh-hans-support.html",
+        "x-default": "/support.html"
+      }
+    },
+    "privacy.html": {
+      "lang": "en",
+      "canonical": "/privacy.html",
+      "alternates": {}
+    },
+    "terms.html": {
+      "lang": "en",
+      "canonical": "/terms.html",
+      "alternates": {
+        "en": "/terms.html",
+        "zh-Hans": "/zh-hans-terms.html",
+        "x-default": "/terms.html"
+      }
+    },
+    "zh-hans-terms.html": {
+      "lang": "zh-Hans",
+      "canonical": "/zh-hans-terms.html",
+      "alternates": {
+        "en": "/terms.html",
+        "zh-Hans": "/zh-hans-terms.html",
+        "x-default": "/terms.html"
+      }
+    }
+  },
+  "apps": [
+    {
+      "id": "lexisprig",
+      "name_en": "LexiSprig",
+      "name_zh": "拾词贴",
+      "description_en": "Turn everyday scenes into multilingual word cards, short stories, and example sentences.",
+      "description_zh": "拍下日常场景，把画面中的事物变成英、日、中文词卡和场景短文，帮你在真实语境中积累表达。",
+      "url_en": "https://lexisprig-app.github.io/",
+      "url_zh": "https://lexisprig-app.github.io/",
+      "icon_source_url": "https://lexisprig-app.github.io/icons/app_icon.png",
+      "icon": "assets/app-icons/lexisprig.webp"
+    },
+    {
+      "id": "scriptpace",
+      "name_en": "ScriptPace",
+      "name_zh": "稿随",
+      "description_en": "A local-first voice-tracking teleprompter for Mac, with iPhone rehearsal and Apple Watch remote control.",
+      "description_zh": "本地优先的 Mac 语音跟随提词器，支持 iPhone 排练和 Apple Watch 遥控。",
+      "url_en": "https://scriptpace.github.io/en/",
+      "url_zh": "https://scriptpace.github.io/zh-hans/",
+      "icon_source_url": "https://scriptpace.github.io/assets/brand/scriptpace-app-icon.png",
+      "icon": "assets/app-icons/scriptpace.webp"
+    },
+    {
+      "id": "beiwen",
+      "name_en": "Beiwen",
+      "name_zh": "备问",
+      "description_en": "An offline-first emergency AI assistant for on-device questions, translation, and image-based clues.",
+      "description_zh": "离线优先的应急 AI 助理，可用本地模型进行问答、翻译和图片线索参考。",
+      "url_en": "https://beiwen-app.github.io/",
+      "url_zh": "https://beiwen-app.github.io/",
+      "icon_source_url": "https://beiwen-app.github.io/assets/beiwen/icon/app-icon.png",
+      "icon": "assets/app-icons/beiwen.webp"
+    },
+    {
+      "id": "inspiration-draft",
+      "name_en": "InspirationDraft",
+      "name_zh": "灵感树洞",
+      "description_en": "Capture ideas as they come, then organize and develop them when you’re ready.",
+      "description_zh": "随手留下灵感，准备好时再整理、继续发展。",
+      "url_en": "https://inspiration-draft.github.io/",
+      "url_zh": "https://inspiration-draft.github.io/zh-hans/",
+      "icon_source_url": "https://inspiration-draft.github.io/icons/app_icon.png",
+      "icon": "assets/app-icons/inspiration-draft.webp"
+    },
+    {
+      "id": "wristmark",
+      "name_en": "WristMark",
+      "name_zh": "时扣",
+      "description_en": "A private meeting assistant for iPhone and Apple Watch, with wrist recording, highlight markers, offline transcription, and reminder and calendar drafts.",
+      "description_zh": "面向 iPhone 与智能手表的私密会议助手，支持抬腕录音、标记重点、本地离线转写，并把纪要整理为提醒与日历草稿。",
+      "url_en": "https://wristmark-app.github.io/",
+      "url_zh": "https://wristmark-app.github.io/",
+      "icon_source_url": "https://wristmark-app.github.io/icons/variants/AppIcon_Default.svg",
+      "icon": "assets/app-icons/wristmark.svg"
+    }
+  ]
+}
